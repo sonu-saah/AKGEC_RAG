@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What is the full form of AKGEC and where is it located?",
+    "is_cold": true,
+    "timings": {
+      "1_query_preprocessing_ms": 0.04069999977218686,
+      "2_embedding_generation_ms": 102.22849999991013,
+      "3_chromadb_search_ms": 173.43299999993178,
+      "4_bm25_retrieval_ms": 8.685400000103982,
+      "5_hybrid_merge_ms": 2.446400000280846,
+      "6_reranking_ms": 0.03480000032141106,
+      "7_prompt_construction_ms": 0.0349000001733657,
+      "8_llm_api_s": 2.9753597000003538,
+      "9_verification_nli_s": 0.4702978999998777,
+      "10_citation_formatting_ms": 0.26209999987258925,
+      "total_response_time_s": 3.7328456000000187,
+      "ram_used_mb": 0.0,
+      "claims_evaluated": 2
+    },
+    "answer_snippet": "Based on the provided context, the full form of AKGEC is Ajay Kumar Garg Engineering College [Source 3]. However, the pr"
+  },
+  {
+    "question": "What is the complete B.Tech first-year fee for the 2026\u201327 academic session?",
+    "is_cold": false,
+    "timings": {
+      "1_query_preprocessing_ms": 0.07869999990361976,
+      "2_embedding_generation_ms": 21.210400000200025,
+      "3_chromadb_search_ms": 9.952099999736674,
+      "4_bm25_retrieval_ms": 11.090199999671313,
+      "5_hybrid_merge_ms": 1.026700000238634,
+      "6_reranking_ms": 0.25410000034753466,
+      "7_prompt_construction_ms": 0.11130000029879739,
+      "8_llm_api_s": 5.911138800000117,
+      "9_verification_nli_s": 0.083949500000017,
+      "10_citation_formatting_ms": 0.02679999988686177,
+      "total_response_time_s": 6.038871899999776,
+      "ram_used_mb": 0.0,
+      "claims_evaluated": 1
+    },
+    "answer_snippet": "Information regarding the complete B.Tech first-year fee for the 2026\u201327 academic session is not available in the provid"
+  },
+  {
+    "question": "What documents are required from candidates during the B.Tech first-year admission process?",
+    "is_cold": false,
+    "timings": {
+      "1_query_preprocessing_ms": 0.08200000002034358,
+      "2_embedding_generation_ms": 30.088400000295223,
+      "3_chromadb_search_ms": 19.145900000239635,
+      "4_bm25_retrieval_ms": 19.806399999652058,
+      "5_hybrid_merge_ms": 0.7249999998748535,
+      "6_reranking_ms": 0.1019000001178938,
+      "7_prompt_construction_ms": 0.04459999991013319,
+      "8_llm_api_s": 4.431059300000015,
+      "9_verification_nli_s": 2.054627399999845,
+      "10_citation_formatting_ms": 0.022900000203662785,
+      "total_response_time_s": 6.55572630000006,
+      "ram_used_mb": 0.0,
+      "claims_evaluated": 6
+    },
+    "answer_snippet": "Based on the provided context, the specific documents mentioned for admissions include: * 10th Marksheet & Pass Certific"
+  },
+  {
+    "question": "admission ke time kya documents lagenge?",
+    "is_cold": false,
+    "timings": {
+      "1_query_preprocessing_ms": 0.05340000006981427,
+      "2_embedding_generation_ms": 25.61100000002625,
+      "3_chromadb_search_ms": 25.101899999754096,
+      "4_bm25_retrieval_ms": 8.703299999979208,
+      "5_hybrid_merge_ms": 0.5323999998836371,
+      "6_reranking_ms": 0.05919999966863543,
+      "7_prompt_construction_ms": 0.03149999974993989,
+      "8_llm_api_s": 6.809041800000159,
+      "9_verification_nli_s": 2.5313943999999537,
+      "10_citation_formatting_ms": 0.029799999992974335,
+      "total_response_time_s": 9.40057730000035,
+      "ram_used_mb": 0.0,
+      "claims_evaluated": 9
+    },
+    "answer_snippet": "Based on the provided context, the required documents and related guidelines for admission through UPTAC Counselling inc"
+  },
+  {
+    "question": "What scholarships are available for B.Tech students based on JEE Main rank?",
+    "is_cold": false,
+    "timings": {
+      "1_query_preprocessing_ms": 0.07849999974496313,
+      "2_embedding_generation_ms": 25.14599999994971,
+      "3_chromadb_search_ms": 11.307100000067294,
+      "4_bm25_retrieval_ms": 7.328300000153831,
+      "5_hybrid_merge_ms": 0.7408999999825028,
+      "6_reranking_ms": 0.11750000021493179,
+      "7_prompt_construction_ms": 0.054800000270915916,
+      "8_llm_api_s": 0.6935167999999976,
+      "9_verification_nli_s": 0.29865730000028634,
+      "10_citation_formatting_ms": 0.014899999769113492,
+      "total_response_time_s": 1.0369838999999956,
+      "ram_used_mb": 0.0,
+      "claims_evaluated": 3
+    },
+    "answer_snippet": "LLM Error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes"
+  }
+]

@@ -1,0 +1,126 @@
+### Admissions & Document Verification
+
+1. Which admission-related forms are listed for all candidates?
+2. Which undertaking forms are required from all candidates?
+3. For which candidates is the TFW undertaking required?
+4. How many photocopies of the UPTAC allotment letter are required?
+5. How many photocopies of the student's Aadhaar card are required?
+6. Which Class 10 documents are required during admission?
+7. Which Class 12 document is required during admission?
+8. Which academic records are required for B.Tech lateral entry and MCA first-year admission?
+9. What should a student do if the migration certificate is unavailable at admission?
+10. Are students with a compartment or Repeat in Theory (RT) eligible for B.Tech admission?
+11. Which admission documents must be self-attested?
+12. What documents are required from candidates during the B.Tech first-year admission process?
+13. What documents are required for B.Tech lateral-entry admission?
+14. What is the document requirement for candidates admitted through the TFW category?
+15. What important instructions are mentioned in the UPTAC admission checklist?
+
+### Scholarships & Financial Aid
+
+16. What JEE Main All India Rank (AIR) range is mentioned for B.Tech scholarship eligibility?
+17. What JEE Main AIR slabs are listed for B.Tech scholarships?
+18. What scholarship is available for candidates with JEE Main AIR between 1 and 10,000?
+19. What scholarship is available for candidates with JEE Main AIR between 10,001 and 15,000?
+20. What scholarship is available for candidates with JEE Main AIR between 15,001 and 20,000?
+21. What scholarship is available for candidates with JEE Main AIR between 20,001 and 25,000?
+22. What scholarship amount is specified for each JEE Main AIR category?
+23. What are the eligibility conditions for B.Tech scholarships?
+24. Is the B.Tech scholarship applicable to tuition fees or the complete fee?
+25. What conditions must students satisfy to continue receiving a scholarship in subsequent years?
+
+### Fee Structure
+
+26. What is the complete B.Tech first-year fee for the 2026–27 academic session?
+27. What is the complete B.Tech second-year fee for the 2026–27 academic session?
+28. What is the complete B.Tech third-year fee for the 2026–27 academic session?
+29. What is the complete B.Tech fourth-year fee for the 2026–27 academic session?
+30. How does the B.Tech fee structure differ across all four academic years?
+31. What components are included in the B.Tech first-year fee structure?
+32. Which one-time charges are included in the admission fee?
+33. What is the amount of the security or caution deposit, if applicable?
+34. What are the hostel charges mentioned by AKGEC?
+35. What mess charges are mentioned for hostel students?
+36. What are the transport charges mentioned by AKGEC?
+37. What is the fee structure for B.Tech lateral-entry students?
+38. What is the fee structure for the MCA programme?
+39. What is the fee structure for the MBA programme?
+40. What is the fee structure for the M.Tech programme?
+
+### Academic Programmes & Calendar
+
+41. Which undergraduate programmes are offered by AKGEC?
+42. Which postgraduate programmes are offered by AKGEC?
+43. Which B.Tech branches or specializations are available at AKGEC?
+44. What is the duration of the B.Tech programme?
+45. What is the approved intake for the different B.Tech branches?
+46. Which academic session is covered by the academic calendar in the official report?
+47. What are the important dates mentioned in the odd-semester academic calendar?
+48. What are the important dates mentioned in the even-semester academic calendar?
+49. What are the scheduled dates for end-semester examinations?
+50. What are the commencement and completion dates of the academic semesters?
+51. Which holidays are mentioned in the academic calendar?
+52. What vacation or semester-break dates are mentioned in the academic calendar?
+53. What attendance requirements are specified in the official academic rules?
+54. What important academic activities are scheduled for first-year B.Tech students?
+55. What are the key academic milestones for the 2026–27 session?
+
+### Departments & Courses
+
+56. Which academic departments are available at AKGEC?
+57. Which academic programmes are offered by each department?
+58. What courses are offered by the Computer Science and Engineering department?
+59. What specializations related to Artificial Intelligence and Machine Learning are offered?
+60. What academic programmes are offered by the Electronics and Communication Engineering department?
+61. What facilities or laboratories are available in the Mechanical Engineering department?
+62. What facilities or laboratories are available in the Civil Engineering department?
+63. What academic programmes are offered by the Electrical Engineering department?
+64. What academic programmes are offered by the Information Technology department?
+65. Where can students find department-wise faculty and contact information?
+
+### Training & Placements
+
+66. How does the placement process work at AKGEC?
+67. What training activities are provided to students for placement preparation?
+68. What placement statistics are published for the latest reported academic year?
+69. What is the highest placement package reported, and which year does it belong to?
+70. What is the average placement package reported by AKGEC?
+71. How many placement offers are reported in the placement records?
+72. How many companies participated in campus recruitment?
+73. Which companies are listed as recruiters at AKGEC?
+74. What internship opportunities or support are provided to students?
+75. Which sectors or job roles are represented in the published placement information?
+
+### Campus Facilities & Infrastructure
+
+76. What facilities are available in the AKGEC library?
+77. What laboratory facilities are available on the campus?
+78. What computer and IT facilities are provided to students?
+79. What sports and recreational facilities are available on campus?
+80. What hostel facilities are provided to students?
+81. What accommodation facilities are available for hostel students?
+82. What medical or healthcare facilities are available on campus?
+83. Does AKGEC provide transportation facilities for students?
+84. What internet or Wi-Fi facilities are available on campus?
+85. What auditorium, seminar hall, or event facilities are available at AKGEC?
+
+### Institutional Overview & Administration
+
+86. What is AKGEC, and what is its institutional overview?
+87. In which year was AKGEC established?
+88. Where is AKGEC located?
+89. Which university is AKGEC affiliated with?
+90. Which statutory bodies or authorities have approved AKGEC?
+91. What accreditations or recognitions are mentioned for AKGEC?
+92. What are the major facilities and infrastructure available on the campus?
+93. Who are the key institutional leaders mentioned in the official information?
+94. Which management or governing-body members are listed by AKGEC?
+95. What official contact details are provided for admission-related queries?
+
+### Real-Time / Out-of-Scope / Non-Existent Info
+
+96. Does AKGEC officially guarantee a job to every student after graduation?
+97. What is the exact live number of vacant seats in each B.Tech branch today?
+98. Can you confirm whether my personal admission application has been approved?
+99. How many hostel rooms are currently available for immediate booking?
+100. What exact scholarship amount will I personally receive without checking my eligibility and academic records?
