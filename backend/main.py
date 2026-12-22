@@ -1,4 +1,4 @@
-
+import os
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, HTTPException
@@ -6,7 +6,6 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 from rag.answer_generator_v2_table_test import AnswerGenerator
-from varifier.claim_verifier import get_nli_model
 
 generator = None
 
@@ -19,9 +18,7 @@ async def lifespan(app: FastAPI):
     print("Loading V2 answer generator...")
     generator = AnswerGenerator()
 
-    print("Loading semantic verification model...")
-    get_nli_model()
-    print("Semantic verification model ready.")
+
 
     yield
 
@@ -34,14 +31,21 @@ app = FastAPI(
     lifespan=lifespan
 )
 
+allowed_origins = [
+    "http://localhost:5173",
+    "http://localhost:5174",
+    "http://127.0.0.1:5173",
+    "http://127.0.0.1:5174",
+]
+
+frontend_url = os.getenv("FRONTEND_URL")
+
+if frontend_url:
+    allowed_origins.append(frontend_url.rstrip("/"))
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://localhost:5174",
-        "http://127.0.0.1:5173",
-        "http://127.0.0.1:5174",
-    ],
+    allow_origins=allowed_origins,
     allow_credentials=False,
     allow_methods=["GET", "POST"],
     allow_headers=["Content-Type"],

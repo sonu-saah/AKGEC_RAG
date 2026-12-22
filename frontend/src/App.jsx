@@ -9,7 +9,7 @@ import {
   Pencil, Sparkles, Home, BookOpen, Link2, ShieldCheck, ArrowRight, FileText
 } from 'lucide-react'
 
-const API_URL = 'http://127.0.0.1:8000/chat'
+const API_URL = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000/chat'
 const CHAT_KEY = 'akgec-chats-v2'
 const THEME_KEY = 'akgec-theme-v2'
 
