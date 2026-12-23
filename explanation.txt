@@ -1,0 +1,252 @@
+========================================
+AKGEC RAG CHATBOT – QUICK REVISION
+========================================
+
+1. PYTHON
+What: Python is a high-level programming language.
+Why: Backend, data processing aur RAG pipeline implement karne ke liye use kiya.
+
+2. WEB SCRAPING
+What: Website se automatically data extract karna.
+Why: Official AKGEC website se college information collect karne ke liye BeautifulSoup use kiya.
+
+3. BEAUTIFULSOUP
+What: Python HTML parsing library.
+Why: Website ke HTML se useful text aur information extract karne ke liye.
+
+4. JSON
+What: Lightweight structured data storage format.
+Why: Collected college information ko structured format mein store karne ke liye.
+
+5. DATA CLEANING
+What: Unwanted, duplicate aur extra data remove karna.
+Why: RAG knowledge base ko clean aur useful banane ke liye.
+
+6. CHUNKING
+What: Large documents ko small text pieces mein divide karna.
+Why: User ke question se related information easily retrieve karne ke liye.
+
+7. EMBEDDINGS
+What: Text ko numerical vectors mein convert karna.
+Why: Text ka semantic meaning compare karke relevant information search karne ke liye.
+
+Model: all-MiniLM-L6-v2
+
+8. CHROMADB
+What: Vector database for storing and searching embeddings.
+Why: College information ke relevant chunks retrieve karne ke liye.
+
+9. BM25
+What: Keyword-based information retrieval algorithm.
+Why: Exact words aur keywords ke basis par relevant chunks find karne ke liye.
+
+10. DENSE RETRIEVAL
+What: Embeddings ke through semantic similarity search.
+Why: User different words use kare tab bhi similar meaning wala content find karne ke liye.
+
+11. HYBRID RETRIEVAL
+What: BM25 + Dense Retrieval ka combination.
+Why: Keyword matching aur semantic search dono ka benefit lene ke liye.
+
+12. RRF (Reciprocal Rank Fusion)
+What: Multiple search result rankings combine karne ki technique.
+Why: BM25 aur dense retrieval ke results ko combine karke better ranking paane ke liye.
+
+13. MMR
+What: Maximum Marginal Relevance; relevance aur diversity balance karta hai.
+Why: Similar ya duplicate chunks select hone ko reduce karne ke liye.
+
+14. FLASHRANK
+What: Lightweight reranking library.
+Why: Retrieved candidate chunks ko relevance ke according dobara rank karne ke liye.
+
+15. TABLE BOOST
+What: Table-related information ko retrieval mein additional importance dena.
+Why: Fees aur other tabular college information accurately retrieve karne ke liye.
+
+16. RAG
+What: Retrieval-Augmented Generation; retrieval + LLM generation.
+Why: Gemini ko relevant AKGEC information provide karke context-based answers generate karwane ke liye.
+
+17. GOOGLE GEMINI
+What: Large Language Model (LLM).
+Why: Retrieved context ko understand karke natural-language answers generate karne ke liye.
+
+18. PROMPT ENGINEERING
+What: LLM ke liye proper instructions design karna.
+Why: Gemini ko retrieved information ke basis par answer dene aur unsupported information avoid karne ke liye.
+
+19. CITATIONS
+What: Answer ke supporting source references.
+Why: Users ko answer ka original source check karne dene ke liye.
+
+20. NLI VERIFICATION
+What: Natural Language Inference; statements ke beech logical relationship check karta hai.
+Why: Answer claims aur retrieved evidence ke support ko evaluate karne ke liye.
+Note: NLI verifier project mein available hai, lekin active API pipeline mein ise automatically used feature claim nahi karna.
+
+21. FASTAPI
+What: Python framework for building APIs.
+Why: React frontend aur RAG backend ke beech communication ke liye.
+
+22. REACT
+What: JavaScript library for building user interfaces.
+Why: Chatbot ka interactive frontend banane ke liye.
+
+23. API
+What: Application Programming Interface; two applications ko communicate karne deta hai.
+Why: Frontend se user question backend tak bhejne ke liye.
+
+24. CORS
+What: Cross-Origin Resource Sharing.
+Why: Different frontend aur backend origins ke beech browser requests allow karne ke liye.
+
+25. DOCKER
+What: Application ko dependencies ke saath container mein package karta hai.
+Why: Backend ko consistent environment mein run aur test karne ke liye.
+
+26. GITHUB
+What: Code hosting and version control platform.
+Why: Project source code store aur manage karne ke liye.
+
+27. VERCEL
+What: Frontend hosting platform.
+Why: React frontend ko publicly deploy karne ke liye.
+
+28. EVALUATION
+What: System performance aur answer correctness test karna.
+Why: 100 questions ke through chatbot ki answer quality evaluate karne ke liye.
+
+========================================
+IMPORTANT SHORT CODE EXAMPLES
+========================================
+
+1. BeautifulSoup – Extract website text
+
+from bs4 import BeautifulSoup
+
+soup = BeautifulSoup(html, "html.parser")
+text = soup.get_text(" ", strip=True)
+
+
+2. Sentence Transformer – Generate embedding
+
+from sentence_transformers import SentenceTransformer
+
+model = SentenceTransformer(
+    "sentence-transformers/all-MiniLM-L6-v2"
+)
+
+vector = model.encode("AKGEC admission")
+
+
+3. BM25 – Keyword retrieval
+
+from rank_bm25 import BM25Okapi
+
+docs = ["AKGEC admission", "College fees"]
+bm25 = BM25Okapi([d.split() for d in docs])
+
+scores = bm25.get_scores(["admission"])
+
+
+4. FastAPI – Basic endpoint
+
+from fastapi import FastAPI
+
+app = FastAPI()
+
+@app.get("/health")
+def health():
+    return {"status": "healthy"}
+
+
+5. React – API request
+
+const response = await fetch(API_URL, {
+    method: "POST",
+    headers: {
+        "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+        question: userQuestion
+    })
+});
+
+
+6. Docker – Important commands
+
+docker build -t akgec-rag-backend .
+
+docker run --rm -p 8080:8080 akgec-rag-backend
+
+
+========================================
+PROJECT PIPELINE – ONE MINUTE REVISION
+========================================
+
+Official Website
+      |
+      v
+Web Scraping
+      |
+      v
+Data Cleaning
+      |
+      v
+JSON Storage
+      |
+      v
+Chunking
+      |
+      v
+Embedding Generation
+      |
+      v
+ChromaDB + BM25
+      |
+      v
+Hybrid Retrieval
+      |
+      v
+RRF + Reranking
+      |
+      v
+Relevant Context
+      |
+      v
+Google Gemini
+      |
+      v
+Answer + Sources
+      |
+      v
+React Frontend
+
+========================================
+PROJECT EVALUATION
+========================================
+
+Total Questions: 100
+
+Round 1: 52 Correct (52%)
+Round 2: 73 Correct (73%)
+Round 3: 81 Correct (81%)
+
+Final:
+81 Correct
+12 Partially Correct
+7 Incorrect
+
+========================================
+DEPLOYMENT STATUS
+========================================
+
+GitHub: Uploaded
+Frontend: Vercel deployed
+Backend: Locally tested with Docker
+Public Backend: Not deployed yet
+
+========================================
+END OF QUICK REVISION NOTES
+========================================
